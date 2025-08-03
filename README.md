@@ -20,14 +20,14 @@ Project involves inserting, updating/editing and removing student record
 7. Open in your browser "http://localhost/student-database
 ---
 ## Files Included:
-'index.php'
-'insert.php'
-'edit.php'
-'modify.php'
-'remove.php'
-'style.css'
-'dbConnect.php'
-'student-catalogue.sql'
+-'index.php'
+-'insert.php'
+-'edit.php'
+-'modify.php'
+-'remove.php'
+-'style.css'
+-'dbConnect.php'
+-'student-catalogue.sql'
 ---
 ## Author
 Made by [Amycodes2025](https://github.com/Amycodes2025)
